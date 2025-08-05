@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Music Player with Slider | Swiper JS</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Album Cover Carousel -->
+    <div class="album-cover">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div
+            class="swiper-slide"
+            data-song="BTS - Boy With Love"
+            data-file="Songs/BTS - Boy With Love.mp3"
+          >
+            <img src="Images/BoyWithlove.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="BTS - Permission to Dance"
+            data-file="Songs/BTS - Permission to Dance.mp3"
+          >
+            <img src="Images/Permisiion to dance.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Golden Official Lyric Video"
+            data-file="Songs/Golden Official Lyric Video.mp3"
+          >
+            <img src="Images/Goldenhuntrix.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Main Rahun"
+            data-file="Songs/Main Rahun (From Parwarish).mp3"
+          >
+            <img src="Images/MainRahun.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Malang Sajna"
+            data-file="Songs/Malang Sajna.mp3"
+          >
+            <img src="Images/MalangSajna.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Payphone"
+            data-file="Songs/Maroon 5 Ft Wiz Khalifa  Payphone.mp3"
+          >
+            <img src="Images/PayphoneCover.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Blank Space"
+            data-file="Songs/Taylor Swift - Blank Space.mp3"
+          >
+            <img src="Images/BlankSpace.jpg" />
+          </div>
+          <div
+            class="swiper-slide"
+            data-song="Cruel Summer"
+            data-file="Songs/Taylor Swift - Cruel Summer.mp3"
+          >
+            <img src="Images/CruelSummer.jpg" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Music Player Controls -->
+    <div class="music-player">
+      <!-- Song Title and Artist Name -->
+      <div class="song-info">
+        <h1 id="songTitle">Song Title</h1>
+        <p id="artistName">Artist Name</p>
+      </div>
+      <!-- Progress Bar -->
+      <input type="range" value="0" id="progress" />
+
+      <!-- Control Buttons -->
+      <div class="controls">
+        <button class="backward">
+          <i class="fa-solid fa-backward"></i>
+        </button>
+        <button class="play-pause-btn">
+          <i class="fa-solid fa-play" id="controlIcon"></i>
+        </button>
+        <button class="forward">
+          <i class="fa-solid fa-forward"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

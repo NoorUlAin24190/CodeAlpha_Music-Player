@@ -1,15 +1,15 @@
 # CodeAlpha_Music-Player
-# 🎧 Stylish Music Player 🎵
+# 🎧 Stylish Music Player 
 
-Welcome to my custom-built **Music Player** — designed not just to play songs, but to *feel* them. This project combines smooth UI, creative animations, and real functionality, all made with 💖 using **HTML**, **CSS**, and **JavaScript**.
+Welcome to my custom-built **Music Player** — designed not just to play songs, but to *feel* them. This project combines smooth UI, creative animations, and real functionality, all made with using **HTML**, **CSS**, and **JavaScript**.
 
-## 🌟 Key Features
+##  Key Features
 
-- 🎼 **Play / Pause / Next / Previous** control
-- 🎧 **Animated homepage** featuring a girl with headphones
-- 💖 Choose your vibe: **Pop**, **Rock**, or **Lovely**
-- 📃 **Sidebar** to display and choose from song list
-- 📱 **Fully responsive** design — mobile-friendly
+-  **Play / Pause / Next / Previous** control
+-  **Animated homepage** featuring a girl with headphones
+-  Choose your vibe: **Pop**, **Rock**, or **Lovely**
+-  **Sidebar** to display and choose from song list
+-  **Fully responsive** design — mobile-friendly
 
 ---
 
